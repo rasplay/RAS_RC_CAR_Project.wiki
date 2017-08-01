@@ -2,4 +2,4 @@
 
 ### This pictures  is all our RC-Car
 
-![](https://github.com/rasplay/RAS_RC_CAR/blob/master/RASTA_RC_remodel.jpg)
+![](https://github.com/rasplay/RAS_RC_CAR/blob/master/RASTA_RC_remodel2.jpg)
