@@ -1,10 +1,6 @@
 ## Welcome to the RAS_RC_CAR wiki!
 
-### Since 2013, OpenMake team has been share and how to make many type RC-Car through our website.
-
-### This pictures is RASTA RC-Car 
-
-![](https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg)
+### Since 2013, OpenMake team has been share and how to make many type RC-Car through our website(http://rasplay.org).
 
 ### RAS_RC_Version 5.0 Update by Multi Controller RC of RaspberryPi Village.
 
@@ -13,9 +9,11 @@ This Original Source is update 5.0 version  of Multi Controller RC for Raspberry
 OpenMake will be support library funciton of RC Car Controller Software and makers can use function in file.
 ```
 #### We will are often update many function through here and Document write manual that how to use library function.
-
 ***
+### This pictures is RASTA RC-Car 
 
+![](https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg)
+***
 ### Attach File Description
 
 * **RAS_RC_Motor_RASTA.py** : RASTA Toy RC Car Motor Control file
