@@ -1,6 +1,6 @@
-### This pictures is about how to Wiring 
+### This pictures is about How to Wiring 
 
-* RaspberryPi with Dual Motor Drive(SN754410NE or L293D)
+* **RaspberryPi with Dual Motor Drive(SN754410NE or L293D)**
 
 * **RAS RC-Car RaspberryPi GPIO PIN Description**
    - **Motor Drive :** SN754410NE
