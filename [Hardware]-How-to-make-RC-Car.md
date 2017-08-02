@@ -2,9 +2,9 @@
 
 * RaspberryPi with Dual Motor Drive(SN754410NE or L293D)
 
-* RAS RC-Car RaspberryPi GPIO PIN Description
-   - Motor Drive : SN754410NE
-   - RaspberryPi GPIO  
+* **RAS RC-Car RaspberryPi GPIO PIN Description**
+   - **Motor Drive :** SN754410NE
+   - **RaspberryPi GPIO**  
       - Motor A : GPIO 20, GPIO 21, GPIO 13(PWM1)
       - Motor B : GPIO 23, GPIO 24, GPIO 18(PWM0)
       - Front LED : GPIO 16
