@@ -14,6 +14,8 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 
 ![](https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg)
 ***
+### [RAS RC-Car RaspberryPi GPIO PIN Description](https://github.com/rasplay/RAS_RC_CAR/wiki/%5BHardware%5D-How-to-make-RC-Car)
+***
 ### Attach File Description
 
 * **RAS_RC_Motor_RASTA.py** : RASTA Toy RC Car Motor Control file
@@ -22,18 +24,5 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 * **pwm_pad_usb.py** : RC Car Control by USB GAMEPAD Joystick
 * **pwm_joy_xiaomi.py** : RC Car Control by Xiaomi Bluetooth Joystick
 
-***
-
-### RAS RC-Car RaspberryPi GPIO PIN Description
-
-* **Motor Drive** : SN754410NE 
-* **RaspberryPi GPIO**
-   
-   - Motor A : GPIO 20, 21, 13(PWM1)
-   - Motor B : GPIO 23, 24, 18(PWM0)
-   - Front LED : 16
-   - Back LED : 26
-
-***
-   
+***   
 **To Be Continue ...**
