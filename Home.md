@@ -6,8 +6,7 @@
 
 <pre>
 This Original Source is update 5.0 version  of Multi Controller RC for RaspberryPi Village.
-OpenMake will be support library funciton of RC Car Controller Software and makers can use function in file.
-<code>
+OpenMake will be support library funciton of RC Car Controller Software and makers can use function in file.</pre>
 
 ##### ※ We will are often update many function through here and Document write manual that how to use library function.
 
