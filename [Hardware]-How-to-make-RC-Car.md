@@ -4,11 +4,11 @@
 
 * RAS RC-Car RaspberryPi GPIO PIN Description
    - Motor Drive : SN754410NE
-RaspberryPi GPIO  
-Motor A : GPIO 20, 21, 13(PWM1)
-Motor B : GPIO 23, 24, 18(PWM0)
-Front LED : 16
-Back LED : 26
+   - RaspberryPi GPIO  
+      - Motor A : GPIO 20, GPIO 21, GPIO 13(PWM1)
+      - Motor B : GPIO 23, GPIO 24, GPIO 18(PWM0)
+      - Front LED : GPIO 16
+      - Back LED : GPIO 26
 
 ![](https://github.com/rasplay/RAS_RC_CAR/blob/master/img/raspberrypi-dcmotor_pwm_bb.jpg)
 
