@@ -12,7 +12,7 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 ***
 ### This pictures is RASTA toy RC-Car remodeling Product.
 
-![](https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg)
+<img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg" width="1200">
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RAS_RC.jpg" width="1200">
 
 ***
