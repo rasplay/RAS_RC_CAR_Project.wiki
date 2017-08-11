@@ -20,11 +20,6 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 ![](https://github.com/rasplay/RAS_RC_CAR/raw/master/img/raspberrypi-dcmotor_pwm_bb.jpg)
 ***
 
-***
-### [RAS RC-Car RaspberryPi GPIO PIN Description](RAS RC-Car RaspberryPi GPIO PIN Description)
-***
-
-
 ### RAS RC-Car support controller bottom. 
 
 * Support **General USB Keyboard**
