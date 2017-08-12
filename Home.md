@@ -24,7 +24,7 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 ||Step-up(boost) module|1EA|Max 3A|
 ||Lithium battery charger module|1EA||
 ||lithium polymer battery|1EA|over 1000mA|
-|Motor Board|Universal test board for RaspberryPi|1EA||
+|Multi-Pi Plus|Universal test board for RaspberryPi|1EA||
 ||Socket connector 20X2, 2.54mm|1EA|Female|
 ||SN754410NE|1EA||
 ||Molex connector|1EA|2pin|
