@@ -10,7 +10,7 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 ##### ※ We will are often update many function through here and Document write manual that how to use library function.
 
 ***
-### This pictures is RASTA toy RC-Car remodeling Product.
+### **This pictures is RASTA toy RC-Car remodeling Product**
 
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg" width="1200">
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RAS_RC.jpg" width="1200">
@@ -19,13 +19,24 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 |Section|Detail|Volume|Remarks|
 |:-------:|:-------:|:------:|:------:|
 |Instrument|RASTA Toy RC CAR|1EA||
+||RapberrryPi Model 3B|1EA||
+||Micro USB Extension cable|2EA|female|
+||Step-up(boost) module|1EA|Max 3A|
+||Lithium battery charger module|1EA||
+||lithium polymer battery|1EA|over 1000mA|
+|Motor Board|Universal test board for RaspberryPi|1EA||
+||Socket connector 20X2, 2.54mm|1EA|Female|
+||SN754410NE|1EA||
+||Molex connector|1EA|2pin|
+||Molex connector|1EA|4pin|
+||Micro on/off Swich|1EA||
 
 ***
 ### [RAS RC-Car RaspberryPi GPIO PIN Description](https://github.com/rasplay/RAS_RC_CAR/wiki/%5BHardware%5D-How-to-make-RC-Car)
 ![](https://github.com/rasplay/RAS_RC_CAR/raw/master/img/raspberrypi-dcmotor_pwm_bb.jpg)
 ***
 
-### RAS RC-Car support controller bottom. 
+### **RAS RC-Car support controller bottom**
 
 * Support **General USB Keyboard**
 * Support **General USB GAMEPAD contoroller**
@@ -33,7 +44,7 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 * Support **Bluetooth Xiaomi Joystick contoroller**
 * Spport **Speed Control(4 Step)**
 
-### Attach File Description
+### **Attach File Description**
 
 * **RAS_RC_Motor_RASTA.py** : RASTA Toy RC Car Motor Control file
 * **RAS_RC_Motor_2WD.py** : 2WD RC Car Motor Control file
@@ -42,4 +53,5 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 * **pwm_joy_xiaomi.py** : RC Car Control by Xiaomi Bluetooth Joystick
 
 ***   
+
 **To Be Continue ...**
