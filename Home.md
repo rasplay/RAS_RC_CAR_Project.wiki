@@ -15,6 +15,11 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RASTA_RC_remodel2.jpg" width="1200">
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RAS_RC.jpg" width="1200">
 
+### RAS RC-Car Parts
+|Section|Detail|Volume|Remarks|
+|:-------:|:-------:|:------:|:------:|
+|Instrument|RASTA Toy RC CAR|1EA||
+
 ***
 ### [RAS RC-Car RaspberryPi GPIO PIN Description](https://github.com/rasplay/RAS_RC_CAR/wiki/%5BHardware%5D-How-to-make-RC-Car)
 ![](https://github.com/rasplay/RAS_RC_CAR/raw/master/img/raspberrypi-dcmotor_pwm_bb.jpg)
