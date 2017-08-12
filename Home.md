@@ -32,7 +32,7 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 ||Micro on/off Swich|1EA||[here](http://store.rclighthouse.com/rc-parts/micro-onoff-power-switch)|
 
 ***
-### [RAS RC-Car RaspberryPi GPIO PIN Description](https://github.com/rasplay/RAS_RC_CAR/wiki/%5BHardware%5D-How-to-make-RC-Car)
+### RAS RC-Car RaspberryPi GPIO PIN Description
 ![](https://github.com/rasplay/RAS_RC_CAR/raw/master/img/raspberrypi-dcmotor_pwm_bb.jpg)
 ***
 
