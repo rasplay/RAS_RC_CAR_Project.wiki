@@ -16,7 +16,7 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 <img src="https://github.com/rasplay/RAS_RC_CAR/blob/master/img/RAS_RC.jpg" width="1200">
 
 ### **RAS RC-Car Parts List**
-|Section|Detail|Volume|Remarks|Link|
+|Section|Detail|Volume|Remarks|Buy Link|
 |:-------:|:-------|:------:|:------:|:------:|
 |Instrument|RASTA Toy RC CAR|1EA||[here](https://www.aliexpress.com/item/New-Year-Gift-Rastar-72560-Cooper-1-14-RC-Sedan-Car-USB-Charge-Remote-Control-Toys/32350484609.html?ws_ab_test=searchweb0_0,searchweb201602_5_10152_10065_10151_10068_10084_10083_10080_10307_10082_10081_10110_10137_10175_10111_10060_10112_10113_10155_10114_10154_10056_10055_10054_10312_10313_10059_10314_10315_100031_10099_10078_10079_10103_10073_10102_10052_10053_10142_10107_10050_10051,searchweb201603_1,ppcSwitch_5&btsid=6aeec25f-ca58-49fd-af79-cdd89883ea69&algo_expid=b29150d3-79c0-4e88-b4ea-ff29a5f78879-6&algo_pvid=b29150d3-79c0-4e88-b4ea-ff29a5f78879)|
 ||RapberrryPi Model 3B|1EA||[here](https://thepihut.com/products/raspberry-pi-3-model-b)|
