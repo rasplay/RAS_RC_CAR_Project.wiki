@@ -17,7 +17,7 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 
 ### **RAS RC-Car Parts**
 |Section|Detail|Volume|Remarks|
-|:-------:|:-------:|:------:|:------:|
+|:-------:|:-------|:------:|:------:|
 |Instrument|RASTA Toy RC CAR|1EA||
 ||RapberrryPi Model 3B|1EA||
 ||Micro USB Extension cable|2EA|female|
