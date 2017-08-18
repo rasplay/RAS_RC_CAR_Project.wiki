@@ -102,6 +102,8 @@ $ sudo chmod 644 /lib/systemd/system/game_pad.service
 
 ```
 $ sudo systemctl daemon-reload
+```
+```
 $ sudo systemctl enable game_pad.service
 ```
 
