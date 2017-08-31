@@ -81,7 +81,7 @@ $ sudo nano /lib/systemd/system/game_pad.service
 
 **Add typing code :**
 
-```
+>
 [Unit]
 Description=RAS RC CAR control through USB GAME PAD
 After=multi-user.target
@@ -92,7 +92,6 @@ ExecStart=/usr/bin/python /home/pi/RAS_RC_CAR_Project/pad_usb.py
 
 [Install]
 WantedBy=multi-user.target
-```
 
 ```
 $ sudo chmod 644 /lib/systemd/system/game_pad.service
@@ -102,12 +101,7 @@ $ sudo chmod 644 /lib/systemd/system/game_pad.service
 
 ```
 $ sudo systemctl daemon-reload
-```
-```
 $ sudo systemctl enable game_pad.service
-```
-
-```
 $ sudo reboot
 ```
 
