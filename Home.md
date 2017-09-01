@@ -31,23 +31,6 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 ||Molex connector|1EA|4pin|[here](https://www.aliexpress.com/item/50Set-XH2-54-Connector-Horizontal-SMD-Socket-2-54mm-Pitch-Pin-Header-2-3-4-5/32788475994.html?ws_ab_test=searchweb0_0,searchweb201602_5_10152_10065_10151_10068_10084_10083_10080_10307_10082_10081_10110_10137_10175_10111_10060_10112_10113_10155_10114_10154_10056_10055_10054_10312_10313_10059_10314_10315_100031_10099_10078_10079_10103_10073_10102_10052_10053_10142_10107_10050_10051,searchweb201603_1,ppcSwitch_5&btsid=ad891934-c376-4730-8e7d-6d60a648c166&algo_expid=94c082a5-ada4-42d2-a91d-cc70e474d72f-0&algo_pvid=94c082a5-ada4-42d2-a91d-cc70e474d72f)|
 ||Micro on/off Swich|1EA||[here](http://store.rclighthouse.com/rc-parts/micro-onoff-power-switch)|
 
-***
-### RAS RC-Car RaspberryPi GPIO PIN Description
-![](https://github.com/rasplay/RAS_RC_CAR/raw/master/img/raspberrypi-dcmotor_pwm_bb.jpg)
-
-### This pictures is about How to Wiring 
-
-* **RaspberryPi with Dual Motor Drive(SN754410NE or L293D)**
-
-* **RAS RC-Car RaspberryPi GPIO PIN Description**
-   - **Motor Drive :** SN754410NE
-   - **RaspberryPi GPIO**  
-      - Motor A : GPIO 20, GPIO 21, GPIO 13(PWM1)
-      - Motor B : GPIO 23, GPIO 24, GPIO 18(PWM0)
-      - Front LED : GPIO 16
-      - Back LED : GPIO 26
-***
-
 ### **RAS RC-Car support controller bottom**
 
 * Support **General USB Keyboard**
@@ -70,47 +53,7 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 * **images.py** : RC Car OLED Image print File
 ***   
 
-
-### RAS RC CAR Python Script Auto run on boot using systemctl.
-
-#### 1. write pad_usb.py File
-
-```
-$ sudo nano /lib/systemd/system/game_pad.service
-```
-
-**Add typing code :**
-<pre><code>
-[Unit]
-Description=RAS RC CAR control through USB GAME PAD
-After=multi-user.target
-
-[Service]
-Type=idle
-ExecStart=/usr/bin/python /home/pi/RAS_RC_CAR_Project/pad_usb.py
-
-[Install]
-WantedBy=multi-user.target
-</code></pre>
-
-```
-$ sudo chmod 644 /lib/systemd/system/game_pad.service
-```
-
-#### 2. Configure systemd
-
-<pre><code>$ sudo systemctl daemon-reload
-$ sudo systemctl enable game_pad.service
-$ sudo reboot
-</code></pre>
-
-#### 3. Check status of pad_usb.py
-
-```
-$ sudo systemctl status game_pad.service
-```
-
-**To Be Continue ...**
+** This Project is Continue ...**
 
 ## Reference Site
  * [RapberryPi Village RC CAR Project](http://www.rasplay.org/?s=RC+CAR)
