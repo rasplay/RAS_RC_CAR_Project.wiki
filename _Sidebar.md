@@ -1,6 +1,6 @@
 # [Wiki Home Page](https://github.com/rasplay/RAS_RC_CAR_Project/wiki)
 
-## [RAS RC-CAR MAKE](RAS-RC-CAR-MAKE)
+## [**RAS RC-CAR MAKE**](RAS-RC-CAR-MAKE)
 
 * [RAS RC-CAR Part List](RAS-RC-CAR-Part-List)
 * [Toy RC-CAR Disassemble](Toy-RC-CAR-Disassemble)
@@ -8,18 +8,23 @@
 * [RAS RC-CAR Modification](RAS-RC-CAR-Modification)
 * [RAS RC-CAR Assemble](RAS-RC-CAR-Assemble)
 
-## [Support Function](Support-Function)
+## [**Support Function**](Support-Function)
 
-* [**TEST_RASTA Motor**](TEST-RASTA-Motor)
-* [**TEST_2WD Motor**](TEST-2WD-Motor)
-* [**TEST_LED ON/OFF**](TEST-LED-ON/OFF)
-* [**TEST_I2C OLED**](TEST-I2C-OLED)
-* [**Keyboard**](Keyboard)
-* [**USB_General_Joystick**](USB-General-Joystick)
-* [**Bluetooth_Joystick**](Bluetooth-Joystick)
-* [**Bluetooth_Xaomi_Joystick**](Bluetooth-Xaomi-Joystick)
-* [**Bluetooth_Wii_Joystick**](Bluetooth-Wii-Joystick)
-* [**Bluetooth_PS3_Joystick**](Bluetooth-PS3-Joystick)
-* [**Wireless_XBOX360_Joystick**](Wireless-XBOX360-Joystick)
-* [**USB_GAME_PAD**](USB-GAME-PAD)
-* [**WiFi_Joystick**](WiFi-Joystick)
+* [TEST_RASTA Motor](TEST-RASTA-Motor)
+* [TEST_2WD Motor](TEST-2WD-Motor)
+* [TEST_LED ON/OFF](TEST-LED-ON/OFF)
+* [TEST_I2C OLED](TEST-I2C-OLED)
+* [Keyboard](Keyboard)
+* [USB_General_Joystick](USB-General-Joystick)
+* [Bluetooth_Joystick](Bluetooth-Joystick)
+* [Bluetooth_Xaomi_Joystick](Bluetooth-Xaomi-Joystick)
+* [Bluetooth_Wii_Joystick](Bluetooth-Wii-Joystick)
+* [Bluetooth_PS3_Joystick](Bluetooth-PS3-Joystick)
+* [Wireless_XBOX360_Joystick](Wireless-XBOX360-Joystick)
+* [USB_GAME_PAD](USB-GAME-PAD)
+* [WiFi_Joystick](WiFi-Joystick)
+
+## [**R-Pi Add Setting**](R-Pi-Add-Setting)
+
+* [Boot On Auto Run](Boot On Auto Run)
+
