@@ -26,5 +26,5 @@
 
 ## [**R-Pi Add Setting**](R-Pi-Add-Setting)
 
-* [Boot On Auto Run](Boot On Auto Run)
+* [Boot On Auto Run](Boot-On-Auto-Run)
 
