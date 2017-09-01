@@ -1,4 +1,4 @@
-# [RAS-RC CAR Project Wiki](https://github.com/rasplay/RAS_RC_CAR_Project/wiki)
+# [RAS-RC CAR Wiki](https://github.com/rasplay/RAS_RC_CAR_Project/wiki)
 
 ## [**RAS RC-CAR MAKE**](RAS-RC-CAR-MAKE)
 
