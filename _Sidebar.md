@@ -12,6 +12,7 @@
 
 * [**TEST_RASTA Motor**](TEST-RASTA-Motor)
 * [**TEST_2WD Motor**](TEST-2WD-Motor)
+* [**TEST_LED ON/OFF**](TEST-LED-ON/OFF)
 * [**TEST_I2C OLED**](TEST-I2C-OLED)
 * [**Keyboard**](Keyboard)
 * [**USB_General_Joystick**](USB-General-Joystick)
