@@ -8,7 +8,7 @@
 * [RAS RC-CAR Modification](RAS-RC-CAR-Modification)
 * [RAS RC-CAR Assemble](RAS-RC-CAR-Assemble)
 
-## [Support Controller](Support-Controller)
+## [Support Function](Support-Function)
 
 * [**TEST_RASTA Motor**](TEST-RASTA-Motor)
 * [**TEST_2WD Motor**](TEST-2WD-Motor)
