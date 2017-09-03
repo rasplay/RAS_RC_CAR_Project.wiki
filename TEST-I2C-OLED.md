@@ -38,37 +38,33 @@ $ cd RAS_RC_CAR_Project/I2C_OLDE/Adafruit_SSD1306
 
 
 ### Install about python modules
-
 ```
 $ sudo apt-get install build-essential python-dev python-pip
 ```
 
 ### Install python Imaging Library
-
 ```
 $ sudo apt-get install python-imaging python-smbus
 ```
 
 ### Install python oled module
-
 ```
 $ sudo apt-get install python-imaging python-smbus
 ```
 
 ### Enable I2C on GUI MODE
-
 <img src="https://github.com/rasplay/RAS_RC_CAR_Project/blob/master/img/I2C_OLED_1.png" width="700">
 <img src="https://github.com/rasplay/RAS_RC_CAR_Project/blob/master/img/I2C_OLED_2.png" width="700">
 
 ### I2C Adress check
-<code>
+<pre><code>
 $ sudo i2cdetect -y 1
-</code>
+</code></pre>
 <img src="https://cdn-learn.adafruit.com/assets/assets/000/042/244/medium800/adafruit_products_i2c.png" width="700">
 
 
 ### Run oled image view 
-<code>
+<pre><code>
 $ cd examples
 $ sudo python images.py
-</code>
+</code></pre>
