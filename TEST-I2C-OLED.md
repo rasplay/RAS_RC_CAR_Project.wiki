@@ -62,15 +62,15 @@ $ sudo apt-get install python-imaging python-smbus
 
 ### I2C Adress check
 
-`$ sudo i2cdetect -y 1`
+```
+$ sudo i2cdetect -y 1
+```
 <img src="https://cdn-learn.adafruit.com/assets/assets/000/042/244/medium800/adafruit_products_i2c.png" width="700">
 
 
 ### Run oled image view 
 
-```
+<pre><code>
 $ cd examples
-```
-```
 $ sudo python images.py
-```
+</code></pre>
