@@ -14,7 +14,13 @@ from motor import *
 
 ### Function Call 
 
-* Sample code
+
+* 2WD_Foward()
+* 2WD_Backward()
+* 2WD_TurnLeft()
+* 2WD_TurnRight()
+
+### Sample code
 
 ```
 if action[6] == '02' and action[7] == '08': # D-pad left/right
