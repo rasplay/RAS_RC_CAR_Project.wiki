@@ -1,4 +1,4 @@
-## This is motor-run library part  on the D.I.Y Toy type include on the RAS RC CAR.
+## This is motor-run library part  on the Toy RC Car MOD type include on the RAS RC CAR.
 
 ### **Python Import**
 
@@ -19,13 +19,10 @@ from RAS_RC_Motor_RASTA import *
 ### Sample code of joy_xiaomi.py
 
 ```
-....
-....
+.
 from RAS_RC_Motor_RASTA import *
-....
-....
-....
-....
+.
+.
 if action[6] == '02' and action[7] == '08': # D-pad left/right
    if action[4] == 'FF' and action[5] == '7F':
        print 'You pressed right on the D-pad'
