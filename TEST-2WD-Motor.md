@@ -1,8 +1,5 @@
 # This is motor-run library part  on the D.I.Y 2WD type include on the RAS RC CAR.
 
-## how to use function call through controller software part create.
-
-
 ### **Python Import**
 
 If you are develop new type controller add file, is include into contents on the `import`.
