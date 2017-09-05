@@ -1,6 +1,6 @@
 # About RAS RC CAR Controller through keyboard
 
-> This is been used RAS-RC_Motor with two library function that Rpi.GPIO and curses.
+> This is been used **RAS-RC_Motor** with two library function that **Rpi.GPIO** and **curses**.
 
 ## Run pwm_kdb.py
 
