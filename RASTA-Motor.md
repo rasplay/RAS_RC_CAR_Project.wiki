@@ -5,7 +5,7 @@
 If you are develop new type controller add file, is include into contents on the `import`.
 ````
 ...
-from RAS_RC_Motor_RASTA import *
+from RAS_RC_Motor import *
 ...
 ````
 
@@ -31,12 +31,6 @@ if action[6] == '02' and action[7] == '08': # D-pad left/right
        print 'You pressed left on the D-pad'
        Toy_Toy_TurnLeft()
 ```
-
-
-...
-from RAS_RC_Motor_2WD import *
-...
-````
 
 ### 2WD Type Function Call 
 
