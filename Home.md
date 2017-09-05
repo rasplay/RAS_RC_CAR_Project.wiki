@@ -42,8 +42,9 @@ OpenMake will be support library funciton of RC Car Controller Software and make
 
 ### **Attach File Description**
 
-* **RAS_RC_Motor_RASTA.py** : RASTA Toy RC Car Motor Control file
-* **RAS_RC_Motor_2WD.py** : 2WD RC Car Motor Control file
+* **RAS_RC_Motor.py** : RASTA Toy with 2WD RC Car Motor Control file
+* ~~**RAS_RC_Motor_RASTA.py** : RASTA Toy RC Car Motor Control file~~
+* ~~**RAS_RC_Motor_2WD.py** : 2WD RC Car Motor Control file~~
 * ~~**pwm_kbd.py** : RC Car Control by Keyboard through SSH~~
 * **kbd.py** : RC Car Control by Keyboard through SSH
 * **pad_usb.py** : RC Car Control by USB GAMEPAD Joystick(4step speed control)
