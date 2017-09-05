@@ -20,7 +20,7 @@ from RAS_RC_Motor import *
 
 ```
 .
-from RAS_RC_Motor_RASTA import *
+from RAS_RC_Motor import *
 .
 .
 if action[6] == '02' and action[7] == '08': # D-pad left/right
@@ -43,7 +43,7 @@ if action[6] == '02' and action[7] == '08': # D-pad left/right
 
 ```
 .
-from RAS_RC_Motor_2WD import *
+from RAS_RC_Motor import *
 .
 .
 .
