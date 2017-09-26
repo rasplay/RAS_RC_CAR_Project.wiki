@@ -26,6 +26,6 @@
 ## [**R-Pi Add Setting**](R-Pi-Add-Setting)
 
 * [Boot On Auto Run](Boot-On-Auto-Run)
-* [AD-HOC Mode Enable](AD-HOC Mode-Enable)
+* [AD-HOC Mode Enable](AD-HOC-Mode-Enable)
 * [WiFi Direct P2P Setting](WiFi-Direct-P2P-Setting)
 
