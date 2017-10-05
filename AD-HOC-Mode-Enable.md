@@ -15,7 +15,7 @@ $ sudo cp /etc/network/interfaces /etc/network/interfaces.orig
 sudo nano /etc/network/interfaces
 ```
 
-`
+<pre><code>
 # interfaces(5) file used by ifup(8) and ifdown(8)
 
 # Please note that this file is written to be used with dhcpcd
@@ -36,7 +36,7 @@ iface wlan0 inet static
   wireless-channel 1
   wireless-essid RPiAdHocNetwork
   wireless-mode ad-hoc
-`
+</pre></code>
 
 ## restart wlan0
 
