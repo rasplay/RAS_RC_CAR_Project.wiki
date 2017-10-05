@@ -1,0 +1,72 @@
+# RaspberryPi AD HOC Mode Enable
+> This description is change wifi mode of RaspberryPi.
+> interfaces file backup of `/etc/network` directory and new write
+
+## Original file Back-up.
+
+```
+$ sudo cp /etc/network/interfaces /etc/network/interfaces.orig
+```
+
+## New file write.
+> nano run `interfaces` file into add contents.
+
+```
+sudo nano /etc/network/interfaces
+```
+
+`
+# interfaces(5) file used by ifup(8) and ifdown(8)
+
+# Please note that this file is written to be used with dhcpcd
+# For static IP, consult /etc/dhcpcd.conf and 'man dhcpcd.conf'
+
+# Include files from /etc/network/interfaces.d:
+source-directory /etc/network/interfaces.d
+
+auto lo
+iface lo inet loopback
+
+iface eth0 inet dhcp
+
+auto wlan0
+iface wlan0 inet static
+  address 10.0.0.1
+  netmask 255.255.255.0
+  wireless-channel 1
+  wireless-essid RPiAdHocNetwork
+  wireless-mode ad-hoc
+`
+
+## restart wlan0
+
+```
+$ sudo ifdown wlan0
+```
+
+```
+$ sudo ifup wlan0
+```
+
+# DHCP Server install
+
+```
+$ sudo apt-get install dhcp3-server
+```
+
+## add `/etc/dhcp/dhcpd.conf`
+
+```
+$ sudo nano /etc/dhcp/dhcpd.conf
+```
+
+`
+ddns-update-style interim;
+default-lease-time 600;
+max-lease-time 7200;
+authoritative;
+log-facility local7;
+subnet 10.0.0.0 netmask 255.255.255.0 {
+  range 10.0.0.5 10.0.0.150;
+}
+`
