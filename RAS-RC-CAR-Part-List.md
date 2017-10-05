@@ -1,5 +1,5 @@
 
-<img src="https://i1.wp.com/www.rasplay.org/wp-content/uploads/DSC_0848.jpg" width="1000">
+<img src="https://i1.wp.com/www.rasplay.org/wp-content/uploads/DSC_0848.jpg" width="800">
 
 |Section|Detail|Volume|Remarks|Buy Link|
 |:-------:|:-------|:------:|:------:|:------:|
