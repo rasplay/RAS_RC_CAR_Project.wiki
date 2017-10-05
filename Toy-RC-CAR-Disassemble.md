@@ -1,5 +1,5 @@
 # Toy RC-CAR : Mini Cooper S 1:14 scale
-> we buy trough various online-shop
+> you can buy trough various online-shop.
 
 <img src="https://i0.wp.com/www.rasplay.org/wp-content/uploads/rc_car.jpg" width="1200">
 
