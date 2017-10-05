@@ -60,7 +60,7 @@ $ sudo apt-get install dhcp3-server
 $ sudo nano /etc/dhcp/dhcpd.conf
 ```
 
-`
+<pre><code>
 ddns-update-style interim;
 default-lease-time 600;
 max-lease-time 7200;
@@ -69,4 +69,4 @@ log-facility local7;
 subnet 10.0.0.0 netmask 255.255.255.0 {
   range 10.0.0.5 10.0.0.150;
 }
-`
+</pre></code>
