@@ -4,6 +4,10 @@
  * [Multi_Control_RC_Car_Project](https://github.com/rasplay/Multi_Control_RC_Car_Project)
  * [Adafruit Python SSD1306](https://github.com/adafruit/Adafruit_Python_SSD1306)
  * [github.com through ewenchou user](https://gist.github.com/ewenchou/be496b2b73be801fd85267ef5471458c)
+ * [
+ad-hoc wifi network rtl 8188cu](https://www.raspberrypi.org/forums/viewtopic.php?f=36&t=18771)
+ * [Ad Hoc setup in RPi 3](https://raspberrypi.stackexchange.com/questions/49660/ad-hoc-setup-in-rpi-3)
+ * [Wireless Communication Between Raspberry Pi and Your Computer](https://spin.atomicobject.com/2013/04/22/raspberry-pi-wireless-communication/)
 
 ----
 **OpenMake Team Open-Project**
